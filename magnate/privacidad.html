@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Privacidad · Magnate Admin</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0; padding: 2.5rem 1.25rem 5rem;
+    background: #14110e; color: #ece7e0;
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 40rem; margin: 0 auto; }
+  .logo { display: block; width: 100%; max-width: 11rem; height: auto; margin: 0 0 1.75rem; }
+  h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 .25rem; color: #d7d8d2; font-weight: 700; }
+  .bajada { color: #ece7e0a6; margin: 0 0 2.5rem; }
+  h2 { font-size: 1.15rem; margin: 2.5rem 0 .75rem; color: #d7d8d2; }
+  h3 { font-size: 1rem; margin: 1.75rem 0 .4rem; color: #ece7e0; }
+  p, li { color: #ece7e0d9; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .4rem 0; }
+  strong { color: #ece7e0; }
+  .destacado {
+    border: 1px solid #d7d8d238; border-radius: .75rem;
+    padding: 1.25rem 1.4rem; margin: 2rem 0; background: #d7d8d212;
+  }
+  .destacado p:first-child { margin-top: 0; }
+  .destacado p:last-child { margin-bottom: 0; }
+  a { color: #d7d8d2; }
+  footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid #ece7e01f; font-size: .9rem; color: #ece7e08c; }
+  footer p { margin: .3rem 0; }
+</style>
+</head>
+<body>
+<main>
+
+<img class="logo" src="/magnate/app/logo.png" alt="Magnate · Selecto Barbería" width="720" height="419">
+
+<h1>Privacidad</h1>
+<p class="bajada">Magnate Admin — la app de trabajo de Magnate · Selecto Barbería.</p>
+
+<div class="destacado">
+  <p>Magnate Admin es una herramienta interna: la usa únicamente el personal de la barbería (dueños,
+  gerentes, encargadas y barberos). No muestra anuncios, no rastrea a nadie entre apps ni sitios
+  web y no usa el identificador publicitario. Para funcionar guarda, en Google Firebase, quién es
+  cada persona del equipo, las citas, las fichas de los clientes, las ventas y los pagos, la caja y
+  una bitácora de quién hizo qué.</p>
+</div>
+
+<h2>Quién es el responsable</h2>
+
+<p>El responsable del tratamiento de los datos personales que se describen en esta página, en los
+términos de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, es
+<strong>MAGNATE Selecto Barbería</strong> (la barbería), con domicilio en <strong>Atlixcáyotl 6510, Plaza
+Los Arcángeles, 72830 San Bernardino Tlaxcalancingo, Puebla</strong>. Para cualquier duda o solicitud
+sobre tus datos, el contacto es el teléfono o WhatsApp <strong>221 219 8277</strong>, o en persona en la barbería.</p>
+
+<h2>Para quién es la app</h2>
+
+<p>Es una app de trabajo del personal. No hay registro abierto: para entrar, el dueño tiene que
+haber dado de alta a la persona en el equipo. Dueños, gerentes y barberos entran en su teléfono con
+su número de celular y un código que llega por SMS. El iPad del mostrador lo vincula el dueño con un
+código de un solo uso y no tiene cuentas personales. Los clientes de la barbería usan otra app,
+MAGNATE, que tiene <a href="/magnate/app/privacidad.html">su propio aviso de privacidad</a>.</p>
+
+<p>Si alguien escribe un número que no está dado de alta, Firebase Authentication procesa ese número
+para verificar el código SMS, y la app no le da acceso.</p>
+
+<h2>Qué datos se tratan</h2>
+
+<h3>Personal del equipo</h3>
+<ul>
+  <li>Nombre, rol (dueño, gerente, encargada o barbero) y si la persona está activa.</li>
+  <li>Número de celular de quien entra con su teléfono: es con el que entra.</li>
+  <li>Horario de trabajo, descansos, vacaciones y permisos; el porcentaje de cada barbero y lo que
+  gana (cada barbero ve solo lo suyo), y qué puede ver y hacer cada persona en la app, que decide el
+  dueño.</li>
+  <li>PIN del mostrador: las versiones actuales ya no lo usan. De quien tuvo uno en versiones
+  anteriores solo se guardó un resumen irreversible (hash con sal), nunca el PIN.</li>
+  <li>Actividad: cada operación queda en la bitácora con el nombre y el rol de quien la hizo, la
+  hora y el aparato desde el que se hizo. Las entradas con celular guardan el número con el que se
+  entró.</li>
+</ul>
+
+<h3>Clientes de la barbería</h3>
+<ul>
+  <li>Nombre, y las preferencias o avisos que el personal anota sobre el cliente (por ejemplo, cómo
+  le gusta el corte).</li>
+  <li>Sus citas, su historial de visitas y lo que se le vendió.</li>
+  <li>Fotos de sus cortes, que el personal toma con la cámara o elige de las fotos del aparato, para
+  recordar cómo le gusta el corte.</li>
+  <li>Si tiene Magnate Elite Club: el paquete, sus fechas, lo que incluye cada mes, lo que ya usó y su
+  regalo de bienvenida.</li>
+  <li>Si usa la app MAGNATE: sus puntos, los premios que canjea y sus calificaciones.</li>
+  <li>Teléfono y fecha de cumpleaños, cuando el negocio los registra. Van en un registro aparte que
+  solo lee el personal con permiso; un barbero solo ve el de los clientes que él dio de alta.</li>
+</ul>
+<p>Desde esta app no se mandan promociones. Si el cliente usa MAGNATE, el personal puede avisarle
+que ya lo están llamando.</p>
+
+<h3>Ventas, pagos y caja</h3>
+<ul>
+  <li>Tickets: número, cliente, barbero, servicios y productos, descuentos y quién los autorizó.</li>
+  <li>Pagos: método (efectivo, tarjeta o transferencia), monto, propina y quién cobró. La app solo
+  registra el método; no procesa pagos con tarjeta ni guarda números de tarjeta.</li>
+  <li>Caja: apertura y cierre de turno, fondo, conteo, diferencia, entradas, salidas y retiros de
+  efectivo con su motivo.</li>
+</ul>
+
+<h3>Avisos y dispositivos</h3>
+<ul>
+  <li>Identificador de instalación de Firebase, para entregar los avisos de la app (citas, alertas,
+  autorizaciones y avisos del mostrador) a quien entra con su teléfono, según los avisos que tenga
+  encendidos. Se da de baja al cerrar sesión. Los avisos llegan por el servicio de notificaciones de
+  Apple.</li>
+  <li>iPads vinculados: nombre del iPad, quién lo vinculó y cuándo se conectó por última vez. El
+  secreto de cada iPad vive en el llavero de ese iPad, sin sincronizarse con iCloud; en el
+  servidor solo se guarda su resumen (hash).</li>
+  <li>La dirección de la impresora de tickets se guarda en el propio iPad. La app se conecta a ella
+  por la red del local; iOS pide permiso de red local para eso.</li>
+  <li>Datos técnicos: los componentes de Firebase envían a Google el modelo del aparato, las versiones
+  del sistema y de la app, el idioma, la zona horaria y la dirección IP, para que la app funcione y para
+  saber qué versiones se usan. No se usan para publicidad.</li>
+</ul>
+
+<h2>Para qué se usan</h2>
+
+<ul>
+  <li>Saber quién es cada persona y quién hizo cada operación.</li>
+  <li>Operar el mostrador: agenda, tickets, cobros, caja e impresión de tickets.</li>
+  <li>Llevar la agenda, los horarios y las vacaciones de cada barbero, y calcular lo que gana.</li>
+  <li>Atender a los clientes: sus fichas, sus fotos de corte y, si usan MAGNATE, sus puntos,
+  premios y Elite.</li>
+  <li>Control interno: detectar movimientos que no cuadran y avisar a los dueños, y que ellos
+  autoricen o revisen lo que corresponde.</li>
+  <li>Cumplir las obligaciones fiscales y contables de la barbería, que incluyen conservar sus
+  registros de ventas.</li>
+</ul>
+<p>No se usan para publicidad ni se venden.</p>
+
+<h2>Dónde se guardan y quién los procesa</h2>
+
+<p>Los datos se guardan en Google Firebase (Authentication, Cloud Firestore, Cloud Storage para las
+fotos, Cloud Functions y Cloud Messaging), un servicio que opera Google. La base de datos está en la ubicación multirregional
+<strong>nam5</strong>, en Estados Unidos, y las funciones del servidor corren en la región
+us-central1, también en Estados Unidos. Es decir, los datos se almacenan y se procesan fuera de
+México. Google los trata para que la app funcione, por cuenta de la barbería.</p>
+
+<h2>Con quién se comparten</h2>
+
+<p>No se venden ni se ceden para publicidad. Los procesan únicamente los servicios necesarios para
+que la app funcione: Google Firebase y, para entregar los avisos, el servicio de notificaciones de
+Apple. Solo se entregarían a una autoridad si una ley o una orden de autoridad competente lo exige.
+La app no incluye herramientas de publicidad ni de analítica del uso de la app; Google solo recibe los
+datos técnicos descritos arriba.</p>
+
+<h2>Lo que la app no recopila</h2>
+
+<ul>
+  <li>No accede a tu ubicación, a tus contactos ni al micrófono.</li>
+  <li>La cámara se usa solo cuando alguien del personal toma la foto del corte de un cliente; para
+  elegir una foto se usa el selector del sistema, que solo entrega la foto escogida.</li>
+  <li>No recopila datos de salud.</li>
+  <li>No usa el identificador publicitario ni te rastrea entre apps y sitios web de otras empresas.</li>
+</ul>
+
+<h2>Cuánto tiempo se guardan</h2>
+
+<p>Las operaciones no se borran: lo que se cancela, se anula o se desactiva queda marcado con su
+motivo y su autor, y la bitácora solo permite agregar registros. La app no borra datos por
+antigüedad.</p>
+<p>Los registros de ventas, pagos y la bitácora se conservan al menos cinco años, el plazo que fija
+el artículo 30 del Código Fiscal de la Federación para la contabilidad y la documentación fiscal
+(se cuenta desde que se presentó, o debió presentarse, la declaración relacionada).</p>
+<p>Además, cada día se hace una copia de seguridad de los registros, que se elimina sola a las 14
+semanas. Un dato suprimido de los registros puede seguir en esas copias hasta que venzan.</p>
+
+<h2>Eliminar tu cuenta</h2>
+
+<p>Si tienes una cuenta en la app, puedes eliminarla tú mismo desde ahí: en el inicio, toca tu
+inicial (<strong>Tu cuenta</strong>) y después <strong>Eliminar mi cuenta</strong>, abajo de «Cerrar
+sesión». El iPad del mostrador no tiene cuentas personales. La app explica lo que pasa y pide escribir
+ELIMINAR para confirmar; no se puede deshacer.</p>
+<ul>
+  <li><strong>Se borra:</strong> tu nombre y tu celular de la ficha del equipo, tu acceso con
+  tu número, los avisos a tus aparatos y, en la bitácora, el número con el que entraste.</li>
+  <li><strong>Se conserva:</strong> las ventas, los cobros, la caja y la bitácora con tu nombre, tal
+  como quedaron en cada operación, durante el plazo que obliga la ley (arriba).</li>
+  <li><strong>Copias de seguridad:</strong> lo borrado desaparece de ellas cuando vencen, a más tardar
+  a las 14 semanas.</li>
+</ul>
+
+<h2>Tus derechos (ARCO) y cómo ejercerlos</h2>
+
+<p>La Ley Federal de Protección de Datos Personales en Posesión de los Particulares (nueva ley
+publicada en el Diario Oficial de la Federación el 20 de marzo de 2025) te da derecho a:</p>
+<ul>
+  <li><strong>Acceso:</strong> saber qué datos tuyos tiene la barbería y cómo se tratan.</li>
+  <li><strong>Rectificación:</strong> corregir datos inexactos, incompletos o desactualizados.</li>
+  <li><strong>Cancelación:</strong> pedir que tus datos dejen de estar en los registros de la
+  barbería. Hay un periodo de bloqueo antes de suprimirlos, y se conserva lo que la ley obliga a
+  conservar, como los registros fiscales.</li>
+  <li><strong>Oposición:</strong> oponerte al tratamiento de tus datos por una causa legítima.</li>
+</ul>
+<p>También puedes pedir que se limite el uso de tus datos o revocar tu consentimiento por el mismo
+medio, sin efectos retroactivos.</p>
+
+<h3>Cómo se pide</h3>
+<p>Pídelo por WhatsApp al <strong>221 219 8277</strong> o en persona en la barbería, e incluye:</p>
+<ul>
+  <li>tu nombre y un medio para responderte;</li>
+  <li>un documento que acredite tu identidad (o la tuya y la de tu representante, si lo hay);</li>
+  <li>la descripción clara de los datos y del derecho que quieres ejercer (para el acceso no hace
+  falta describir los datos);</li>
+  <li>si pides rectificar, los cambios que quieres y los documentos que los respaldan;</li>
+  <li>cualquier dato que ayude a encontrar tu información, como el nombre del barbero que te
+  atiende o la fecha de tu última visita.</li>
+</ul>
+<p>Te responderemos en un máximo de veinte días hábiles desde que recibamos la solicitud; si
+procede, se hará efectiva dentro de los quince días siguientes a la respuesta. Ambos plazos se
+pueden ampliar una sola vez por un periodo igual si las circunstancias lo justifican. Ejercer estos
+derechos es gratis: solo se pueden cobrar los costos de reproducción, copias o envío.</p>
+<p>Si no estás conforme con la respuesta, o no la recibes en el plazo, puedes presentar una
+solicitud de protección de datos ante la Secretaría Anticorrupción y Buen Gobierno, que es la
+autoridad que aplica la ley, dentro de los quince días siguientes a la respuesta (o desde que venza
+el plazo, si no hubo respuesta).</p>
+
+<h2>Seguridad</h2>
+
+<ul>
+  <li>Los datos viajan por conexiones cifradas (HTTPS/TLS) entre la app y Firebase.</li>
+  <li>Cada persona ve solo lo que su rol y sus permisos le dejan. Por ejemplo, los barberos no ven la
+  bitácora ni las alertas, y del teléfono y el cumpleaños de los clientes solo ven los de quienes
+  ellos dieron de alta.</li>
+  <li>Cada cambio queda registrado con su autor, y las reglas del servidor impiden hacerlo con el
+  nombre de otra persona.</li>
+</ul>
+<p>Si ocurre una vulneración de seguridad que afecte de forma significativa tus derechos
+patrimoniales o morales, te lo informaremos de inmediato.</p>
+
+<h2>Menores de edad</h2>
+
+<p>Magnate Admin es una herramienta de trabajo y no está dirigida a menores de edad. Los datos de
+clientes que el personal registra son los de quien recibe el servicio; si es un menor, los
+derechos de esta página los ejerce su representante legal (madre, padre o tutor).</p>
+
+<h2>Cambios a este aviso</h2>
+
+<p>Si esta política cambia, se publicará aquí con una nueva fecha de actualización.</p>
+
+<h2>Contacto</h2>
+
+<p>Dudas sobre privacidad y solicitudes ARCO: el teléfono o WhatsApp <strong>221 219 8277</strong>, o en persona en la barbería.</p>
+
+<footer>
+  <p>Última actualización: 25 de noviembre de 2026 · Magnate Admin</p>
+  <p><a href="/magnate/soporte.html">Soporte</a></p>
+</footer>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,96 @@
+/* Propuesta de apps · Universidad Metropolitana del Golfo
+   Colores del logo: rojo de las barras, cian de la G y la cuadrícula del mapa. */
+:root {
+  --red: #DC0A2B; --ink: #171A26; --ink2: #5E6378; --mute: #6B7084;
+  --bg: #F6F6FA; --line: #E8EAF1; --cyan: #00718E; --grid: #9AC4DD;
+  --s: .8;                  /* escala de los teléfonos; la ajusta propuesta.js */
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: 'Lexend Deca', system-ui, -apple-system, sans-serif; color: var(--ink); background: #FFFFFF; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; }
+a { color: var(--cyan); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+/* cabecera */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 22px; padding-bottom: 22px; }
+.top img { height: 44px; width: auto; display: block; }
+.top span { font-size: 13px; color: var(--mute); text-align: right; }
+
+/* portada, con la cuadrícula del mapa del logo */
+.hero { position: relative; overflow: hidden; padding: 48px 0 72px; }
+.hero::before {
+  content: ''; position: absolute; right: -60px; top: -80px; width: 560px; height: 560px; pointer-events: none;
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 28px 28px; opacity: .45;
+  -webkit-mask-image: radial-gradient(closest-side, #000 20%, transparent); mask-image: radial-gradient(closest-side, #000 20%, transparent);
+}
+.hero .wrap { position: relative; }
+.eyebrow { font-size: 12.5px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--red); }
+.hero h1 { margin-top: 16px; max-width: 14ch; font-size: clamp(36px, 5.4vw, 62px); line-height: 1.03; letter-spacing: -.028em; font-weight: 600; }
+.lead { margin-top: 20px; max-width: 58ch; font-size: clamp(16px, 1.6vw, 19px); line-height: 1.6; color: var(--ink2); }
+.jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.jump a { display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line); background: #FFFFFF; color: var(--ink); text-decoration: none; font-size: 14.5px; font-weight: 500; }
+.jump a:first-child { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
+
+/* paquetes */
+.pack { padding: 80px 0; background: var(--bg); border-top: 1px solid var(--line); scroll-margin-top: 0; }
+.pack.flip { background: #FFFFFF; }
+.pack .grid { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 72px; align-items: start; }
+.pack.flip .grid { grid-template-columns: minmax(0, 1fr) auto; }
+.pack.flip .device { order: 2; }
+.info { padding-top: 8px; }
+.info h2, .future h2 { margin-top: 12px; font-size: clamp(30px, 3.8vw, 44px); line-height: 1.08; letter-spacing: -.022em; font-weight: 600; }
+.desc { margin-top: 16px; max-width: 54ch; font-size: 16.5px; line-height: 1.62; color: var(--ink2); }
+.price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin-top: 30px; padding-left: 16px; border-left: 3px solid var(--red); }
+.price b { font-size: clamp(42px, 4.6vw, 56px); font-weight: 600; letter-spacing: -.03em; line-height: 1; }
+.price span { font-size: 16px; color: var(--ink2); }
+.term { margin-top: 10px; padding-left: 19px; font-size: 14px; color: var(--mute); }
+.includes { margin-top: 32px; padding: 26px 28px; background: #FFFFFF; border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 6px 22px rgba(23,26,38,.06); }
+.pack.flip .includes { background: var(--bg); box-shadow: none; }
+.includes h3 { font-size: 15px; font-weight: 600; }
+.includes ul { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-direction: column; gap: 15px; }
+.includes li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 12px; font-size: 15px; line-height: 1.52; }
+.includes svg { width: 22px; height: 22px; margin-top: 1px; fill: none; stroke: var(--cyan); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* el teléfono: mismo marco que usa el prototipo */
+.device { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.phone {
+  width: calc(390px * var(--s)); height: calc(844px * var(--s)); margin: 11px;
+  border-radius: calc(48px * var(--s)); overflow: hidden; background: var(--bg);
+  box-shadow: 0 0 0 10px #171A26, 0 0 0 11px #3A3F52, 0 40px 80px rgba(23,26,38,.28);
+}
+.phone iframe { display: block; width: 390px; height: 844px; border: 0; transform: scale(var(--s)); transform-origin: 0 0; }
+.hint { font-size: 13.5px; color: var(--ink2); text-align: center; }
+.creds { max-width: calc(390px * var(--s) + 22px); padding: 12px 16px; font-size: 13.5px; line-height: 1.6; color: var(--ink2); text-align: center; background: var(--bg); border-radius: 16px; }
+.creds b { color: var(--ink); font-weight: 600; }
+.dev-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; font-size: 13.5px; }
+.dev-actions button { font: inherit; color: var(--cyan); background: none; border: 0; padding: 0; cursor: pointer; }
+.dev-actions a { text-decoration: none; }
+.dev-actions button:hover, .dev-actions a:hover { text-decoration: underline; }
+
+/* proyectos futuros */
+.future { padding: 80px 0; border-top: 1px solid var(--line); background: var(--bg); }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 30px; }
+.card { padding: 24px; background: #FFFFFF; border: 1px solid var(--line); border-radius: 20px; }
+.card b { display: block; font-size: 18px; font-weight: 600; }
+.card p { margin-top: 8px; font-size: 14.5px; line-height: 1.5; color: var(--ink2); }
+
+/* pie */
+.foot { padding-top: 28px; padding-bottom: 44px; font-size: 13px; line-height: 1.6; color: var(--mute); }
+
+@media (max-width: 900px) {
+  .pack .grid, .pack.flip .grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .pack .device, .pack.flip .device { order: 2; }
+  .pack { padding: 56px 0; }
+}
+@media (max-width: 760px) {
+  .cards { grid-template-columns: minmax(0, 1fr); }
+  .top img { height: 36px; }
+  .top span { font-size: 12px; }
+  .hero { padding: 32px 0 56px; }
+  .hero::before { width: 380px; height: 380px; right: -140px; top: -60px; }
+  .includes { padding: 22px; }
+}
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

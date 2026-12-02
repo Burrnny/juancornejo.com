@@ -3,443 +3,467 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Juan Cornejo · Apps para negocios reales</title>
-<meta name="description" content="Diseño y construyo sistemas completos de apps para restaurantes y negocios de servicio en México y EE. UU.: la app que ven tus clientes, la app con la que opera tu equipo y el backend seguro que las conecta.">
+<meta name="description" content="Diseño y construyo sistemas completos de apps para negocios en México y EE. UU.: la app que ven tus clientes, la app con la que opera tu equipo y el servidor que las conecta.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="180x180">
 <link rel="canonical" href="https://juancornejo.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Juan Cornejo · Apps para negocios reales">
-<meta property="og:description" content="4 negocios, 7 apps nativas, 2 países. San Marco, ShineBright, El Compa y La Cocina — sistemas completos de app cliente + app negocio.">
+<meta property="og:description" content="7 proyectos y 11 apps nativas: Magnate, San Marco, ShineBright, El Compa, Harli Studio, Horalia y Escuela de Blackjack.">
 <meta property="og:image" content="https://juancornejo.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Monograma jc y el wordmark juan cornejo · Apps para negocios reales">
 <meta property="og:url" content="https://juancornejo.com/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/Fraunces72-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="resume.css">
+<link rel="preload" href="assets/fonts/Archivo-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="site.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Juan Cornejo","url":"https://juancornejo.com/",
 "jobTitle":"iOS & Android developer"}
 </script>
+<script src="site.js" defer></script>
 </head>
 <body>
+<a class="skip" href="#proyectos" data-i18n="nav.skip">Ir a los proyectos</a>
 
-<header class="topbar">
-  <a class="topbar__brand" href="/">juan cornejo·</a>
-  <div class="topbar__spacer"></div>
-  <div class="lang" role="group" aria-label="Idioma / Language">
-    <button data-lang-btn="es" aria-pressed="true">ES</button>
-    <button data-lang-btn="en" aria-pressed="false">EN</button>
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="/"><img src="assets/img/jc-mark.svg" alt="" width="30" height="30"><span>Juan Cornejo</span></a>
+    <nav class="nav__links" aria-label="Secciones">
+      <a href="#proyectos" data-i18n="nav.work">Proyectos</a>
+      <a href="#proceso" data-i18n="nav.process">Cómo trabajo</a>
+      <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+    </nav>
+    <div class="nav__end">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang-btn="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--light" href="#contacto" data-i18n="nav.cta">Escríbeme</a>
+    </div>
   </div>
-  <a class="topbar__cta" href="#contacto" data-i18n="nav.contact">Contacto</a>
 </header>
 
-<ul class="dots" aria-hidden="true">
-  <li><a href="#top"><span>Inicio</span></a></li>
-  <li><a href="#sanmarco"><span>San Marco</span></a></li>
-  <li><a href="#shinebright"><span>ShineBright</span></a></li>
-  <li><a href="#elcompa"><span>El Compa</span></a></li>
-  <li><a href="#lacocina"><span>La Cocina</span></a></li>
-  <li><a href="#proceso"><span data-i18n="dot.process">Proceso</span></a></li>
-  <li><a href="#contacto"><span data-i18n="dot.contact">Contacto</span></a></li>
-</ul>
-
-<!-- ============ HERO ============ -->
-<section class="hero" id="top" data-spy>
-  <div class="hero__glow" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-  <div class="hero__inner">
-    <p class="kicker rv" data-i18n="hero.kicker">Juan Cornejo · Portafolio</p>
-    <h1 class="rv" data-i18n="hero.h1">Apps que los negocios <em>usan a diario</em>.</h1>
-    <p class="hero__sub rv" data-i18n="hero.sub">Diseño y construyo sistemas completos para restaurantes y negocios de servicio en México y EE. UU.: la app que ven tus clientes, la app con la que opera tu equipo, y el backend seguro que las conecta.</p>
+<main>
+<!-- ============ PORTADA ============ -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="pills rv">
+      <span class="pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.6"/></svg><span data-i18n="hero.p1">Apps nativas para iPhone, iPad y Android</span></span>
+      <span class="pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.6"/></svg><span data-i18n="hero.p2">Negocios en México y EE. UU.</span></span>
+    </div>
+    <h1 class="rv" data-i18n="hero.h1">Apps que los negocios usan a diario.</h1>
+    <p class="hero__sub rv" data-i18n="hero.sub">Diseño y construyo sistemas completos: la app que ven tus clientes, la app con la que opera tu equipo y el servidor que las conecta.</p>
     <div class="hero__ctas rv">
-      <a class="btn btn--gold" href="#contacto" data-i18n="hero.cta1">Hablemos de tu app</a>
-      <a class="btn btn--ghost" href="#sanmarco" data-i18n="hero.cta2">Ver los proyectos</a>
+      <a class="btn btn--light" href="#contacto" data-i18n="hero.cta1">Hablemos de tu app</a>
+      <a class="btn btn--ghost" href="#proyectos"><span data-i18n="hero.cta2">Ver los proyectos</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-    <div class="hero__stats rv">
-      <div><b>4</b><span data-i18n="hero.s1">negocios reales</span></div>
-      <div><b>7</b><span data-i18n="hero.s2">apps nativas</span></div>
-      <div><b>2</b><span data-i18n="hero.s3">países</span></div>
-      <div><b>100%</b><span data-i18n="hero.s4">a la medida</span></div>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <div class="phone phone--l"><div class="phone__screen"><img src="assets/img/elcompa/demo-01.webp" alt="" width="775" height="1600"></div></div>
+    <div class="phone phone--c"><div class="phone__screen"><img src="assets/img/sanmarco/sim-01.webp" alt="" width="737" height="1600"></div></div>
+    <div class="phone phone--r"><div class="phone__screen"><img src="assets/img/shinebright/es/c1.webp" data-lang-src="assets/img/shinebright/{lang}/c1.webp" alt="" width="775" height="1600"></div></div>
+    <img class="float float--1" src="assets/img/magnate/icon-clientes.webp" alt="" width="512" height="512">
+    <img class="float float--2" src="assets/img/sanmarco/icon-cliente.webp" alt="" width="512" height="512">
+    <img class="float float--3" src="assets/img/shinebright/icon-cliente.webp" alt="" width="512" height="512">
+    <img class="float float--4" src="assets/img/elcompa/icon-admin.webp" alt="" width="512" height="512">
+    <img class="float float--5" src="assets/img/harli/icon.webp" alt="" width="512" height="512">
+    <img class="float float--6" src="assets/img/horalia/icon.webp" alt="" width="512" height="512">
+    <div class="statcard statcard--a">
+      <span class="sc-ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></svg></span>
+      <span><b data-i18n="hero.ca.t">11 apps nativas</b><span>iPhone · iPad · Android</span></span>
+    </div>
+    <div class="statcard statcard--b">
+      <span class="sc-ico"><svg viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></svg></span>
+      <span><b data-i18n="hero.cb.t">En uso a diario</b><span data-i18n="hero.cb.s">El Compa · 2 sucursales</span></span>
     </div>
   </div>
 </section>
 
-<!-- ============ 01 · SAN MARCO ============ -->
-<section class="chapter chapter--sanmarco" id="sanmarco" data-spy>
-  <div class="chapter__inner">
-    <span class="ch-num" aria-hidden="true">01</span>
-    <div class="ch-head rv">
-      <img class="ch-icon" src="assets/img/sanmarco/icon-cliente.webp" alt="Ícono de San Marco" width="84" height="84">
-      <div>
-        <p class="ch-kicker" data-i18n="sm.kicker">Caso 01 · Restaurante italiano · Atlixco, Puebla</p>
-        <h2 class="ch-title">San Marco</h2>
-        <p class="ch-pitch" data-i18n="sm.pitch">Un programa de lealtad hecho juego —torre de niveles, ruleta y un rompecabezas fotográfico— más reservas con negociación en vivo y un panel de operación que el restaurante usa en iPad.</p>
-        <ul class="ch-chips">
-          <li data-i18n="sm.chip1">2 apps iOS</li>
-          <li class="hot" data-i18n="sm.chip2">En App Store</li>
-          <li data-i18n="sm.chip3">Firebase</li>
-        </ul>
-      </div>
+<!-- ============ ÍNDICE ============ -->
+<section class="band" aria-labelledby="idx-h">
+  <div class="wrap">
+    <div class="band__head rv">
+      <p class="eyebrow" data-i18n="idx.eyebrow">Portafolio</p>
+      <h2 class="h2" id="idx-h" data-i18n="idx.h2">Siete proyectos, <span class="dim">once apps.</span></h2>
     </div>
-
-    <div class="ch-stage rv">
-      <div class="duo">
-        <div class="device-col">
-          <div class="phone">
-            <div class="phone__screen">
-              <img src="assets/img/sanmarco/sim-01.webp" alt="La Carta: cards del menú de San Marco" loading="lazy">
-              <img src="assets/img/sanmarco/sim-03.webp" alt="Ficha del restaurante y reservas" loading="lazy">
-              <img src="assets/img/sanmarco/sim-02.webp" alt="Torre de recompensas y rompecabezas" loading="lazy">
-            </div>
-          </div>
-          <div class="device-label"><b data-i18n="sm.devc.t">San Marco</b><span data-i18n="sm.devc.s">lo que ven tus comensales</span></div>
-        </div>
-        <div class="device-col">
-          <div class="phone">
-            <div class="phone__screen">
-              <img src="assets/img/sanmarco/resto-01.webp" alt="Mapa de mesas en vivo del panel de gestión" loading="lazy">
-              <img src="assets/img/sanmarco/resto-02.webp" alt="Cupones del panel de gestión" loading="lazy">
-              <img src="assets/img/sanmarco/resto-03.webp" alt="Panel de gestión de San Marco" loading="lazy">
-            </div>
-          </div>
-          <div class="device-label"><b data-i18n="sm.devb.t">San Marco Restaurante</b><span data-i18n="sm.devb.s">gestión: mesas, cupones, reservas</span></div>
-        </div>
-      </div>
-      <div class="cards">
-        <div class="card"><img src="assets/img/sanmarco/shot-01.webp" alt="Reservas de San Marco" loading="lazy"></div>
-        <div class="card"><img src="assets/img/sanmarco/shot-03.webp" alt="Recompensas y rompecabezas" loading="lazy"></div>
-        <div class="card"><img src="assets/img/sanmarco/shot-02.webp" alt="Pedidos para llevar" loading="lazy"></div>
-        <div class="card"><img src="assets/img/sanmarco/shot-04.webp" alt="Cupones de San Marco" loading="lazy"></div>
-        <div class="card"><img src="assets/img/sanmarco/shot-05.webp" alt="Menú digital de San Marco" loading="lazy"></div>
-      </div>
-      <p class="note" data-i18n="sm.cap">Tarjetas oficiales de la ficha en App Store.</p>
-      <p class="demo-note" data-i18n="ui.demo">Capturas con datos de ejemplo — no muestran información real de ningún negocio ni de sus clientes.</p>
-    </div>
-
-    <div class="apps2 rv">
-      <div class="app-card">
-        <h4><small data-i18n="sm.appc.k">App del cliente</small>San Marco</h4>
-        <p data-i18n="sm.appc.d">Menú digital, reservas y pedidos para llevar, puntos por visita y consumo, premios por nivel, ruleta y rompecabezas. Inicio de sesión por SMS o con Apple.</p>
-      </div>
-      <div class="app-card">
-        <h4><small data-i18n="sm.appb.k">App del negocio</small>San Marco Restaurante</h4>
-        <p data-i18n="sm.appb.d">Mapa de mesas en vivo, reservas con contraoferta, escáner de cupones, campañas push, análisis mensual y sub-cuentas de staff con 14 permisos granulares. iPhone y iPad.</p>
-      </div>
-    </div>
-
-    <ul class="feats rv">
-      <li><i>n.º 01</i><b data-i18n="sm.f1t">Torre de 15 niveles</b><span data-i18n="sm.f1d">Cada visita suma puntos; cada nivel destapa un premio de la casa.</span></li>
-      <li><i>n.º 02</i><b data-i18n="sm.f2t">Ruleta Bronce · Plata · Oro</b><span data-i18n="sm.f2d">En los niveles clave gira una ruleta; el servidor decide el premio.</span></li>
-      <li><i>n.º 03</i><b data-i18n="sm.f3t">Rompecabezas fotográfico</b><span data-i18n="sm.f3d">15 piezas que se desbloquean al subir de nivel; completarlo premia con vino.</span></li>
-      <li><i>n.º 04</i><b data-i18n="sm.f4t">Reservas con contraoferta</b><span data-i18n="sm.f4d">El staff puede proponer otra hora o zona; el cliente acepta desde su app.</span></li>
-      <li><i>n.º 05</i><b data-i18n="sm.f5t">Mapa de mesas en vivo</b><span data-i18n="sm.f5d">Plano del restaurante con estados, unión de mesas y lista de espera.</span></li>
-      <li><i>n.º 06</i><b data-i18n="sm.f6t">Temporadas</b><span data-i18n="sm.f6d">El pase se reinicia por temporada y los puntos de por vida se conservan.</span></li>
-      <li><i>n.º 07</i><b data-i18n="sm.f7t">Cupones con QR</b><span data-i18n="sm.f7d">Canje en caja con escáner integrado y validación en el servidor.</span></li>
-      <li><i>n.º 08</i><b data-i18n="sm.f8t">Personal con permisos</b><span data-i18n="sm.f8d">El dueño crea cuentas de staff con 14 capacidades granulares.</span></li>
+    <ul class="idx rv">
+      <li><a href="#magnate"><img src="assets/img/magnate/icon-clientes.webp" alt="" width="512" height="512" loading="lazy"><span><b>Magnate</b><span data-i18n="idx.mg">Barbería</span></span></a></li>
+      <li><a href="#sanmarco"><img src="assets/img/sanmarco/icon-cliente.webp" alt="" width="512" height="512" loading="lazy"><span><b>San Marco</b><span data-i18n="idx.sm">Restaurante italiano</span></span></a></li>
+      <li><a href="#shinebright"><img src="assets/img/shinebright/icon-cliente.webp" alt="" width="512" height="512" loading="lazy"><span><b>ShineBright</b><span data-i18n="idx.sb">Limpieza a domicilio</span></span></a></li>
+      <li><a href="#elcompa"><img src="assets/img/elcompa/icon-admin.webp" alt="" width="512" height="512" loading="lazy"><span><b>El Compa</b><span data-i18n="idx.ec">Taquerías</span></span></a></li>
+      <li><a href="#harli"><img src="assets/img/harli/icon.webp" alt="" width="512" height="512" loading="lazy"><span><b>Harli Studio</b><span data-i18n="idx.ha">Spa estético</span></span></a></li>
+      <li><a href="#horalia"><img src="assets/img/horalia/icon.webp" alt="" width="512" height="512" loading="lazy"><span><b>Horalia</b><span data-i18n="idx.ho">Horas y cuentas</span></span></a></li>
+      <li><a href="#blackjack"><img src="assets/img/blackjack/icon.webp" alt="" width="512" height="512" loading="lazy"><span><b>Escuela de Blackjack</b><span data-i18n="idx.bj">Entrenador de estrategia</span></span></a></li>
     </ul>
+  </div>
+</section>
 
-    <div class="arch rv" role="img" aria-label="Arquitectura del sistema San Marco">
-      <div class="arch__node"><b>San Marco</b><span data-i18n="sm.arch.a">App cliente (iPhone)</span></div>
-      <div class="arch__link"></div>
-      <div class="arch__node arch__node--core"><b>Firebase</b><span data-i18n="sm.arch.b">Nube segura · tiempo real</span></div>
-      <div class="arch__link"></div>
-      <div class="arch__node"><b>Restaurante</b><span data-i18n="sm.arch.c">App staff (iPhone · iPad)</span></div>
-    </div>
-
-    <div class="ch-stats rv">
-      <div><b>2</b><span data-i18n="sm.s1">apps iOS</span></div>
-      <div><b>15</b><span data-i18n="sm.s2">niveles de premio</span></div>
-      <div><b>24</b><span data-i18n="sm.s3">pantallas</span></div>
-      <div><b>14</b><span data-i18n="sm.s4">permisos de staff</span></div>
+<!-- ============ LO QUE CONSTRUYO ============ -->
+<section class="section" aria-labelledby="bd-h">
+  <div class="wrap">
+    <p class="eyebrow rv" data-i18n="bd.eyebrow">Lo que construyo</p>
+    <h2 class="h2 rv" id="bd-h" data-i18n="bd.h2">Un sistema completo, <span class="dim">no solo una app.</span></h2>
+    <div class="tiles">
+      <div class="tile rv">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg></span>
+        <b data-i18n="bd.t1t">La app de tus clientes</b>
+        <p data-i18n="bd.t1d">Reservan, piden, pagan y juntan puntos desde su teléfono.</p>
+      </div>
+      <div class="tile rv">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V2.8h6V4M8.5 10.5l2 2 4-4.5M8.5 16h7"/></svg></span>
+        <b data-i18n="bd.t2t">La app de tu equipo</b>
+        <p data-i18n="bd.t2d">Agenda, inventario, cobros y cortes de caja, en iPhone, iPad o Android.</p>
+      </div>
+      <div class="tile rv">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3.5" width="16" height="7" rx="2"/><rect x="4" y="13.5" width="16" height="7" rx="2"/><path d="M8 7h.01M8 17h.01"/></svg></span>
+        <b data-i18n="bd.t3t">El servidor que las conecta</b>
+        <p data-i18n="bd.t3d">La información vive en un solo lugar y cada quien ve solo lo que le toca.</p>
+      </div>
+      <div class="tile rv">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.5M7.5 8 12 3.5 16.5 8"/><path d="M5 14.5v4A2.5 2.5 0 0 0 7.5 21h9a2.5 2.5 0 0 0 2.5-2.5v-4"/></svg></span>
+        <b data-i18n="bd.t4t">Publicada y en marcha</b>
+        <p data-i18n="bd.t4d">Tu app en la tienda y operando, con notificaciones y soporte.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ============ 02 · SHINEBRIGHT ============ -->
-<section class="chapter chapter--shinebright" id="shinebright" data-spy>
-  <div class="chapter__inner">
-    <span class="ch-num" aria-hidden="true">02</span>
-    <div class="ch-head rv">
-      <img class="ch-icon" src="assets/img/shinebright/icon-cliente.webp" alt="Ícono de ShineBright" width="84" height="84">
+<!-- ============ PROYECTOS ============ -->
+<section class="projects" id="proyectos" aria-labelledby="pj-h">
+  <div class="wrap">
+    <div class="projects__head">
       <div>
-        <p class="ch-kicker" data-i18n="sb.kicker">Caso 02 · Limpieza a domicilio · Estados Unidos</p>
-        <h2 class="ch-title">ShineBright</h2>
-        <p class="ch-pitch" data-i18n="sb.pitch">Dos apps nativas sobre un design system propio: los clientes reservan, negocian su cotización, pagan y chatean; el negocio opera agenda, CRM, cupones y métricas.</p>
-        <ul class="ch-chips">
-          <li data-i18n="sb.chip1">2 apps iOS</li>
-          <li class="hot" data-i18n="sb.chip2">En desarrollo</li>
-          <li data-i18n="sb.chip3">Swift 6</li>
-          <li data-i18n="sb.chip4">Español + inglés</li>
-        </ul>
+        <p class="eyebrow rv" data-i18n="pj.eyebrow">Proyectos</p>
+        <h2 class="h2 rv" id="pj-h" data-i18n="pj.h2">Cada proyecto, <span class="dim">de cerca.</span></h2>
       </div>
+      <p class="projects__note rv" data-i18n="pj.note">Todas las capturas usan datos de ejemplo: no muestran información real de ningún negocio ni de sus clientes.</p>
     </div>
 
-    <div class="ch-stage rv">
-      <div class="duo">
-        <div class="device-col">
-          <div class="phone">
-            <div class="phone__screen">
-              <img src="assets/img/shinebright/es/c1.webp" data-lang-src="assets/img/shinebright/{lang}/c1.webp" alt="Home de ShineBright con próxima visita" loading="lazy">
-              <img src="assets/img/shinebright/es/c2.webp" data-lang-src="assets/img/shinebright/{lang}/c2.webp" alt="Flujo de reserva de ShineBright" loading="lazy">
-              <img src="assets/img/shinebright/es/c3.webp" data-lang-src="assets/img/shinebright/{lang}/c3.webp" alt="Pase de lealtad y cupones" loading="lazy">
-              <img src="assets/img/shinebright/es/c4.webp" data-lang-src="assets/img/shinebright/{lang}/c4.webp" alt="Chat con el equipo" loading="lazy">
-            </div>
+    <div class="proj-list">
+
+      <!-- Magnate -->
+      <article class="proj proj--dark" id="magnate">
+        <div class="proj__text rv">
+          <p class="proj__kicker" data-i18n="mg.kicker">Barbería · Tlaxcalancingo, Puebla</p>
+          <h3>Magnate</h3>
+          <p class="proj__pitch" data-i18n="mg.pitch">Dos apps para una barbería: los clientes agendan su cita, se apuntan a la lista de espera y juntan puntos; el negocio cobra, hace sus cortes y organiza a su equipo desde el iPhone o el iPad del mostrador.</p>
+          <ul class="chips">
+            <li data-i18n="mg.chip1">iPhone, iPad y Android</li>
+            <li class="live" data-i18n="ui.appstore">En App Store</li>
+          </ul>
+          <div class="apps">
+            <div class="app"><img src="assets/img/magnate/icon-clientes.webp" alt="" width="512" height="512" loading="lazy"><div><small data-i18n="ui.client">App de clientes</small><b>MAGNATE CLUB</b><p data-i18n="mg.a1">Agendan, mueven o cancelan su cita, avisan «ya llegué» o «voy tarde», repiten su servicio de siempre y juntan puntos y premios.</p></div></div>
+            <div class="app"><img src="assets/img/magnate/icon-admin.webp" alt="" width="512" height="512" loading="lazy"><div><small data-i18n="ui.business">App del negocio</small><b>Magnate Admin</b><p data-i18n="mg.a2">Agenda, tickets, autorizaciones, cortes de caja, inventario, catálogo y precios y el equipo, según el rol; en el iPad, el mostrador con agenda, ventas y caja.</p></div></div>
           </div>
-          <div class="device-label"><b data-i18n="sb.devc.t">ShineBright</b><span data-i18n="sb.devc.s">lo que ven tus clientes · ES/EN</span></div>
+          <ul class="feats">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="mg.f1">Lista de espera: avisa si se libera un lugar.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="mg.f2">Membresía Elite con servicios incluidos cada mes.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="mg.f3">Agenda con quién pagó, quién no llegó y quién está en silla.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="mg.f4">Corte de la semana con la comisión de cada barbero.</span></li>
+          </ul>
         </div>
-        <div class="device-col">
-          <div class="phone">
-            <div class="phone__screen">
-              <img src="assets/img/shinebright/a1.webp" alt="Dashboard del negocio con agenda de hoy" loading="lazy">
-              <img src="assets/img/shinebright/a2.webp" alt="CRM de clientes" loading="lazy">
-              <img src="assets/img/shinebright/a3.webp" alt="Confirmación de pagos" loading="lazy">
-              <img src="assets/img/shinebright/a4.webp" alt="Métricas y top clientes" loading="lazy">
-              <img src="assets/img/shinebright/a5.webp" alt="Cupones del negocio" loading="lazy">
-            </div>
+        <div class="shots rv">
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen">
+              <img src="assets/img/magnate/clientes-01.webp" alt="Inicio con la membresía Elite" data-alt-en="Home with the Elite membership" width="737" height="1600" loading="lazy">
+              <img src="assets/img/magnate/clientes-02.webp" alt="Agendar cita: día y hora" data-alt-en="Booking: day and time" width="737" height="1600" loading="lazy">
+              <img src="assets/img/magnate/clientes-03.webp" alt="Mis citas: la próxima y las anteriores" data-alt-en="My appointments: next and past" width="737" height="1600" loading="lazy">
+            </div></div>
+            <figcaption><b>MAGNATE CLUB</b><span data-i18n="ui.seen">lo que ven tus clientes</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen">
+              <img src="assets/img/magnate/admin-01.webp" alt="Agenda del día" data-alt-en="Today’s agenda" width="737" height="1600" loading="lazy">
+              <img src="assets/img/magnate/admin-02.webp" alt="Ticket con servicios y cobro" data-alt-en="Ticket with services and checkout" width="737" height="1600" loading="lazy">
+              <img src="assets/img/magnate/admin-03.webp" alt="Corte de la semana" data-alt-en="Weekly close" width="737" height="1600" loading="lazy">
+            </div></div>
+            <figcaption><b>Magnate Admin</b><span data-i18n="ui.runs">con lo que opera el negocio</span></figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- San Marco -->
+      <article class="proj proj--flip" id="sanmarco">
+        <div class="proj__text rv">
+          <p class="proj__kicker" data-i18n="sm.kicker">Restaurante italiano · Atlixco, Puebla</p>
+          <h3>San Marco</h3>
+          <p class="proj__pitch" data-i18n="sm.pitch">Un programa de lealtad hecho juego —torre de niveles, ruleta y un rompecabezas fotográfico— más reservas con negociación en vivo y un panel de operación que el restaurante usa en iPad.</p>
+          <ul class="chips">
+            <li data-i18n="sm.chip1">2 apps iOS</li>
+            <li class="live" data-i18n="ui.appstore">En App Store</li>
+            <li data-i18n="sm.chip3">iPhone y iPad</li>
+          </ul>
+          <div class="apps">
+            <div class="app"><img src="assets/img/sanmarco/icon-cliente.webp" alt="" width="512" height="512" loading="lazy"><div><small data-i18n="ui.client">App de clientes</small><b>San Marco</b><p data-i18n="sm.a1">Menú digital, reservas y pedidos para llevar, puntos por visita y consumo, premios por nivel, ruleta y rompecabezas.</p></div></div>
+            <div class="app"><img src="assets/img/sanmarco/icon-resto.webp" alt="" width="512" height="512" loading="lazy"><div><small data-i18n="ui.business">App del negocio</small><b>San Marco Restaurante</b><p data-i18n="sm.a2">Mapa de mesas en vivo, reservas con contraoferta, escáner de cupones, campañas push y cuentas de staff con 14 permisos.</p></div></div>
           </div>
-          <div class="device-label"><b data-i18n="sb.devb.t">ShineBright Admin</b><span data-i18n="sb.devb.s">con lo que opera el negocio</span></div>
+          <ul class="feats">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="sm.f1">Torre de 15 niveles: cada visita suma puntos.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="sm.f2">Ruleta Bronce, Plata y Oro; el premio lo decide el servidor.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="sm.f3">Rompecabezas de 15 piezas que premia con vino.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="sm.f4">Reservas con contraoferta de hora o zona.</span></li>
+          </ul>
         </div>
-      </div>
-      <p class="demo-note" data-i18n="ui.demo">Capturas con datos de ejemplo — no muestran información real de ningún negocio ni de sus clientes.</p>
-    </div>
+        <div class="shots rv">
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen">
+              <img src="assets/img/sanmarco/sim-01.webp" alt="La Carta: el menú de San Marco" width="737" height="1600" loading="lazy">
+              <img src="assets/img/sanmarco/sim-03.webp" alt="Ficha del restaurante y reservas" width="737" height="1600" loading="lazy">
+              <img src="assets/img/sanmarco/sim-02.webp" alt="Torre de recompensas y rompecabezas" width="737" height="1600" loading="lazy">
+            </div></div>
+            <figcaption><b>San Marco</b><span data-i18n="sm.c1">lo que ven tus comensales</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen">
+              <img src="assets/img/sanmarco/resto-01.webp" alt="Mapa de mesas en vivo" width="737" height="1600" loading="lazy">
+              <img src="assets/img/sanmarco/resto-02.webp" alt="Cupones del restaurante" width="737" height="1600" loading="lazy">
+              <img src="assets/img/sanmarco/resto-03.webp" alt="Panel de gestión de San Marco" width="737" height="1600" loading="lazy">
+            </div></div>
+            <figcaption><b>San Marco Restaurante</b><span data-i18n="sm.c2">mesas, cupones y reservas</span></figcaption>
+          </figure>
+        </div>
+      </article>
 
-    <div class="apps2 rv">
-      <div class="app-card">
-        <h4><small data-i18n="sb.appc.k">App del cliente</small>ShineBright</h4>
-        <p data-i18n="sb.appc.d">Reserva multi-paso, cotización con contraoferta, pago por Zelle con comprobante, chat en vivo, pase de lealtad y calificación del servicio.</p>
-      </div>
-      <div class="app-card">
-        <h4><small data-i18n="sb.appb.k">App del negocio</small>ShineBright Admin</h4>
-        <p data-i18n="sb.appb.d">Agenda del día, calendario con bloqueo de horarios, CRM con notas y etiquetas, cupones, confirmación de pagos, difusiones push y métricas del negocio.</p>
-      </div>
-    </div>
+      <!-- ShineBright -->
+      <article class="proj" id="shinebright">
+        <div class="proj__text rv">
+          <p class="proj__kicker" data-i18n="sb.kicker">Limpieza a domicilio · Los Ángeles, EE. UU.</p>
+          <h3>ShineBright</h3>
+          <p class="proj__pitch" data-i18n="sb.pitch">Dos apps nativas sobre un design system propio: los clientes reservan, negocian su cotización, pagan y chatean; el negocio opera agenda, CRM, cupones y métricas.</p>
+          <ul class="chips">
+            <li data-i18n="sb.chip1">2 apps iOS</li>
+            <li data-i18n="ui.dev">En desarrollo</li>
+            <li data-i18n="ui.bilingual">Español + inglés</li>
+          </ul>
+          <div class="apps">
+            <div class="app"><img src="assets/img/shinebright/icon-cliente.webp" alt="" width="512" height="512" loading="lazy"><div><small data-i18n="ui.client">App de clientes</small><b>ShineBright</b><p data-i18n="sb.a1">Reserva en varios pasos, cotización con contraoferta, pago por Zelle con comprobante, chat en vivo y pase de lealtad.</p></div></div>
+            <div class="app"><img src="assets/img/shinebright/icon-admin.webp" alt="" width="512" height="512" loading="lazy"><div><small data-i18n="ui.business">App del negocio</small><b>ShineBright Admin</b><p data-i18n="sb.a2">Agenda del día, calendario con bloqueos, CRM con notas, cupones, confirmación de pagos, difusiones push y métricas.</p></div></div>
+          </div>
+          <ul class="feats">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="sb.f1">Cotización que el cliente acepta con un toque.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="sb.f2">Pagos con comprobante y confirmación del negocio.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="sb.f3">Limpiezas recurrentes que se reagendan solas.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="sb.f4">Recordatorios la noche anterior y la mañana de cada visita.</span></li>
+          </ul>
+        </div>
+        <div class="shots rv">
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen">
+              <img src="assets/img/shinebright/es/c1.webp" data-lang-src="assets/img/shinebright/{lang}/c1.webp" alt="Inicio con la próxima visita" data-alt-en="Home with the next visit" width="775" height="1600" loading="lazy">
+              <img src="assets/img/shinebright/es/c2.webp" data-lang-src="assets/img/shinebright/{lang}/c2.webp" alt="Reserva de una limpieza" data-alt-en="Booking a cleaning" width="775" height="1600" loading="lazy">
+              <img src="assets/img/shinebright/es/c3.webp" data-lang-src="assets/img/shinebright/{lang}/c3.webp" alt="Pase de lealtad y cupones" data-alt-en="Loyalty pass and coupons" width="775" height="1600" loading="lazy">
+              <img src="assets/img/shinebright/es/c4.webp" data-lang-src="assets/img/shinebright/{lang}/c4.webp" alt="Chat con el equipo" data-alt-en="Chat with the team" width="775" height="1600" loading="lazy">
+            </div></div>
+            <figcaption><b>ShineBright</b><span data-i18n="ui.seen">lo que ven tus clientes</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen">
+              <img src="assets/img/shinebright/a1.webp" alt="Agenda de hoy" data-alt-en="Today’s schedule" width="775" height="1600" loading="lazy">
+              <img src="assets/img/shinebright/a2.webp" alt="CRM de clientes" data-alt-en="Client CRM" width="775" height="1600" loading="lazy">
+              <img src="assets/img/shinebright/a3.webp" alt="Confirmación de pagos" data-alt-en="Payment confirmation" width="775" height="1600" loading="lazy">
+              <img src="assets/img/shinebright/a4.webp" alt="Métricas del negocio" data-alt-en="Business metrics" width="775" height="1600" loading="lazy">
+              <img src="assets/img/shinebright/a5.webp" alt="Cupones del negocio" data-alt-en="Business coupons" width="775" height="1600" loading="lazy">
+            </div></div>
+            <figcaption><b>ShineBright Admin</b><span data-i18n="ui.runs">con lo que opera el negocio</span></figcaption>
+          </figure>
+        </div>
+      </article>
 
-    <ul class="feats rv">
-      <li><i>n.º 01</i><b data-i18n="sb.f1t">Cotización negociable</b><span data-i18n="sb.f1d">El equipo contraoferta y el cliente acepta con un toque.</span></li>
-      <li><i>n.º 02</i><b data-i18n="sb.f2t">Pagos con comprobante</b><span data-i18n="sb.f2d">Zelle con captura del recibo y confirmación del negocio, o pago en sitio.</span></li>
-      <li><i>n.º 03</i><b data-i18n="sb.f3t">Chat en vivo</b><span data-i18n="sb.f3d">Cliente y negocio conversan dentro de la app, con notificaciones.</span></li>
-      <li><i>n.º 04</i><b data-i18n="sb.f4t">Limpiezas recurrentes</b><span data-i18n="sb.f4d">El servidor re-agenda solo, según el plan de cada cliente.</span></li>
-      <li><i>n.º 05</i><b data-i18n="sb.f5t">Pase de sellos</b><span data-i18n="sb.f5d">Recompensa configurable cada 5 visitas.</span></li>
-      <li><i>n.º 06</i><b data-i18n="sb.f6t">CRM con seguimientos</b><span data-i18n="sb.f6d">Rebooks vencidos, clientes nuevos y win-back, con resumen nocturno.</span></li>
-      <li><i>n.º 07</i><b data-i18n="sb.f7t">Recordatorios automáticos</b><span data-i18n="sb.f7d">Push la noche anterior y la mañana de cada visita.</span></li>
-      <li><i>n.º 08</i><b data-i18n="sb.f8t">Seguridad de datos</b><span data-i18n="sb.f8d">App Check, límites por usuario y reglas cubiertas por tests.</span></li>
-    </ul>
+      <!-- El Compa -->
+      <article class="proj proj--dark proj--flip" id="elcompa">
+        <div class="proj__text rv">
+          <p class="proj__kicker" data-i18n="ec.kicker">Taquerías · 2 sucursales · Puebla</p>
+          <h3>El Compa</h3>
+          <p class="proj__pitch" data-i18n="ec.pitch">El dueño dirige desde iPhone; los encargados capturan desde Android. Inventario con semáforo, nómina semanal y cierres de caja, con el servidor como única fuente de la verdad.</p>
+          <ul class="chips">
+            <li data-i18n="ec.chip1">iOS + Android nativo</li>
+            <li class="live" data-i18n="ec.chip2">En producción · uso diario</li>
+          </ul>
+          <div class="apps">
+            <div class="app"><img src="assets/img/elcompa/icon-admin.webp" alt="" width="512" height="512" loading="lazy"><div><small data-i18n="ec.k1">App del dueño · iOS</small><b>El Compa Admin</b><p data-i18n="ec.a1">Inventario con semáforo de 6 niveles, nómina semanal, empleados y vacaciones, proveedores y cierres de caja con gráficas.</p></div></div>
+            <div class="app"><img src="assets/img/elcompa/icon-android.webp" alt="" width="432" height="432" loading="lazy"><div><small data-i18n="ec.k2">App de encargados · Android</small><b>El Compa Supervisores</b><p data-i18n="ec.a2">Captura diaria de inventario dentro de ventanas de tiempo, envío de pagos y reportes al dueño.</p></div></div>
+          </div>
+          <ul class="feats">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="ec.f1">Semáforo de stock por producto y sucursal.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="ec.f2">La hora la dicta el servidor, no el teléfono.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="ec.f3">Cada domingo la nómina se cierra y queda auditada.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="ec.f4">Lo que pasa en la sucursal le llega al dueño al momento.</span></li>
+          </ul>
+        </div>
+        <div class="shots rv">
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen">
+              <img src="assets/img/elcompa/demo-01.webp" alt="Inventario con semáforo" data-alt-en="Traffic-light inventory" width="775" height="1600" loading="lazy">
+              <img src="assets/img/elcompa/demo-02.webp" alt="Nómina semanal" data-alt-en="Weekly payroll" width="775" height="1600" loading="lazy">
+              <img src="assets/img/elcompa/demo-03.webp" alt="Estadísticas y cierres" data-alt-en="Stats and cash closes" width="775" height="1600" loading="lazy">
+            </div></div>
+            <figcaption><b>El Compa Admin</b><span data-i18n="ec.c1">iOS · el dueño</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone phone--android"><div class="phone__screen">
+              <img src="assets/img/elcompa/android-demo-01.webp" alt="Captura de inventario" data-alt-en="Inventory capture" width="720" height="1600" loading="lazy">
+              <img src="assets/img/elcompa/android-demo-02.webp" alt="Envío de pagos del encargado" data-alt-en="Manager payment submission" width="720" height="1600" loading="lazy">
+              <img src="assets/img/elcompa/android-demo-03.webp" alt="Reportes al dueño" data-alt-en="Reports to the owner" width="720" height="1600" loading="lazy">
+            </div></div>
+            <figcaption><b>Supervisores</b><span data-i18n="ec.c2">Android · los encargados</span></figcaption>
+          </figure>
+        </div>
+      </article>
 
-    <div class="arch rv" role="img" aria-label="Arquitectura del sistema ShineBright">
-      <div class="arch__node"><b>ShineBright</b><span data-i18n="sb.arch.a">App cliente</span></div>
-      <div class="arch__link"></div>
-      <div class="arch__node arch__node--core"><b>Firebase</b><span data-i18n="sb.arch.b">Nube segura · tiempo real</span></div>
-      <div class="arch__link"></div>
-      <div class="arch__node"><b>Admin</b><span data-i18n="sb.arch.c">App del negocio</span></div>
-    </div>
+      <!-- Harli Studio -->
+      <article class="proj" id="harli">
+        <div class="proj__text rv">
+          <p class="proj__kicker" data-i18n="ha.kicker">Spa estético · San Andrés Cholula, Puebla</p>
+          <h3>Harli Studio</h3>
+          <p class="proj__pitch" data-i18n="ha.pitch">La agenda, las clientas, los paquetes y los cobros del spa en una sola app, con una vista para la administradora y otra para la encargada.</p>
+          <ul class="chips">
+            <li data-i18n="ha.chip1">iPhone y iPad</li>
+            <li class="live" data-i18n="ui.appstore">En App Store</li>
+          </ul>
+          <div class="apps">
+            <div class="app"><img src="assets/img/harli/icon.webp" alt="" width="512" height="512" loading="lazy"><div><small data-i18n="ui.business">App del negocio</small><b>Harli Studio</b><p data-i18n="ha.a1">Citas del día, clientas con su historial, paquetes por sesiones y cobros con corte semanal y mensual.</p></div></div>
+          </div>
+          <ul class="feats">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="ha.f1">Roles de administradora y encargada.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="ha.f2">Paquetes por sesiones, con la sesión de cada cita.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="ha.f3">Sigue funcionando sin internet.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="ha.f4">En iPad, la lista y el detalle lado a lado.</span></li>
+          </ul>
+        </div>
+        <div class="shots rv">
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen"><img src="assets/img/harli/01.webp" alt="Agenda del día" data-alt-en="Today’s appointments" width="737" height="1600" loading="lazy"></div></div>
+            <figcaption><span data-i18n="ha.c1">Agenda del día</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen"><img src="assets/img/harli/02.webp" alt="Paquetes y servicios" data-alt-en="Packages and services" width="737" height="1600" loading="lazy"></div></div>
+            <figcaption><span data-i18n="ha.c2">Paquetes y servicios</span></figcaption>
+          </figure>
+        </div>
+      </article>
 
-    <div class="ch-stats rv">
-      <div><b>2</b><span data-i18n="sb.s1">apps nativas</span></div>
-      <div><b>52</b><span data-i18n="sb.s2">pantallas</span></div>
-      <div><b>2</b><span data-i18n="sb.s3">idiomas</span></div>
-      <div><b>5</b><span data-i18n="sb.s4">visitas por recompensa</span></div>
+      <!-- Horalia -->
+      <article class="proj proj--flip" id="horalia">
+        <div class="proj__text rv">
+          <p class="proj__kicker" data-i18n="ho.kicker">Horas y cuentas · iPhone</p>
+          <h3>Horalia</h3>
+          <p class="proj__pitch" data-i18n="ho.pitch">Lleva las horas que trabajas para cada familia, calcula lo que te deben y cierra la cuenta con un ticket que puedes compartir. Todo se guarda en tu propia cuenta de iCloud.</p>
+          <ul class="chips">
+            <li>iPhone</li>
+            <li class="live" data-i18n="ui.appstore">En App Store</li>
+            <li data-i18n="ui.bilingual">Español + inglés</li>
+          </ul>
+          <div class="apps">
+            <div class="app"><img src="assets/img/horalia/icon.webp" alt="" width="512" height="512" loading="lazy"><div><small data-i18n="ho.k1">Para quien trabaja por horas</small><b>Horalia</b><p data-i18n="ho.a1">Tarifa por familia, turnos de noche, trabajos de varios días y un ticket numerado que se comparte en PDF.</p></div></div>
+          </div>
+          <ul class="feats">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="ho.f1">Lo pendiente por cobrar de cada familia.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="ho.f2">Calendario con registros futuros y recados.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="ho.f3">Inventario con su propio corte y fotos de los tickets.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="ho.f4">Todo en tu iCloud: sin servidor, sin cuenta y sin anuncios.</span></li>
+          </ul>
+          <a class="proj__link" href="/horalia/"><span data-i18n="ho.link">Ver la página de Horalia</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="shots shots--3 rv">
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen"><img src="assets/img/horalia/es/01.webp" data-lang-src="assets/img/horalia/{lang}/01.webp" alt="Lo pendiente por cobrar" data-alt-en="What’s pending to collect" width="737" height="1600" loading="lazy"></div></div>
+            <figcaption><span data-i18n="ho.c1">Lo pendiente por cobrar</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen"><img src="assets/img/horalia/es/02.webp" data-lang-src="assets/img/horalia/{lang}/02.webp" alt="Registrar actividad" data-alt-en="Log activity" width="737" height="1600" loading="lazy"></div></div>
+            <figcaption><span data-i18n="ho.c2">Registrar actividad</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen"><img src="assets/img/horalia/es/03.webp" data-lang-src="assets/img/horalia/{lang}/03.webp" alt="Ticket para compartir" data-alt-en="Shareable receipt" width="737" height="1600" loading="lazy"></div></div>
+            <figcaption><span data-i18n="ho.c3">Ticket para compartir</span></figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- Escuela de Blackjack -->
+      <article class="proj proj--dark" id="blackjack">
+        <div class="proj__text rv">
+          <p class="proj__kicker" data-i18n="bj.kicker">Entrenador de estrategia · iPhone y iPad</p>
+          <h3 data-i18n="bj.name">Escuela de Blackjack</h3>
+          <p class="proj__pitch" data-i18n="bj.pitch">La estrategia perfecta de cinco variantes de blackjack, con el porqué de cada jugada. Sin dinero, sin apuestas y sin anuncios.</p>
+          <ul class="chips">
+            <li data-i18n="bj.chip1">iPhone y iPad</li>
+            <li data-i18n="ui.dev">En desarrollo</li>
+            <li data-i18n="ui.bilingual">Español + inglés</li>
+          </ul>
+          <ul class="feats">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="bj.f1">Cinco variantes de blackjack.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="bj.f2">El porqué de cada jugada.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="bj.f3">Sin dinero y sin apuestas.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span data-i18n="bj.f4">Sin anuncios.</span></li>
+          </ul>
+          <a class="proj__link" href="/escuela-de-blackjack/"><span data-i18n="bj.link">Ver la página de la app</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="shots shots--3 rv">
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen"><img src="assets/img/blackjack/es/01.webp" data-lang-src="assets/img/blackjack/{lang}/01.webp" alt="Mesa de práctica con una mano por decidir" data-alt-en="Practice table with a hand to play" width="737" height="1600" loading="lazy"></div></div>
+            <figcaption><span data-i18n="bj.c1">Práctica</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen"><img src="assets/img/blackjack/es/02.webp" data-lang-src="assets/img/blackjack/{lang}/02.webp" alt="Tabla de estrategia ideal" data-alt-en="Ideal strategy chart" width="737" height="1600" loading="lazy"></div></div>
+            <figcaption><span data-i18n="bj.c2">Estrategia ideal</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><div class="phone__screen"><img src="assets/img/blackjack/es/03.webp" data-lang-src="assets/img/blackjack/{lang}/03.webp" alt="Laboratorio de probabilidades" data-alt-en="Probability lab" width="737" height="1600" loading="lazy"></div></div>
+            <figcaption><span data-i18n="bj.c3">Laboratorio de probabilidades</span></figcaption>
+          </figure>
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
 
-<!-- ============ 03 · EL COMPA ============ -->
-<section class="chapter chapter--elcompa" id="elcompa" data-spy>
-  <div class="chapter__inner">
-    <span class="ch-num" aria-hidden="true">03</span>
-    <div class="ch-head rv">
-      <img class="ch-icon" src="assets/img/elcompa/icon-admin.webp" alt="Ícono de El Compa" width="84" height="84">
-      <div>
-        <p class="ch-kicker" data-i18n="ec.kicker">Caso 03 · Taquerías · 2 sucursales · Puebla</p>
-        <h2 class="ch-title">El Compa</h2>
-        <p class="ch-pitch" data-i18n="ec.pitch">El dueño dirige desde iPhone; los encargados capturan desde Android. Inventario con semáforo, nómina semanal y cierres de caja — con el servidor como única fuente de la verdad.</p>
-        <ul class="ch-chips">
-          <li data-i18n="ec.chip1">iOS + Android nativo</li>
-          <li class="hot" data-i18n="ec.chip2">En producción · uso diario</li>
-          <li data-i18n="ec.chip3">Firebase</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="ch-stage rv">
-      <div class="duo">
-        <div class="device-col">
-          <div class="phone">
-            <div class="phone__screen">
-              <img src="assets/img/elcompa/demo-01.webp" alt="Inventario con semáforo de El Compa Admin (datos de ejemplo)" loading="lazy">
-              <img src="assets/img/elcompa/demo-02.webp" alt="Nómina semanal de El Compa Admin (datos de ejemplo)" loading="lazy">
-              <img src="assets/img/elcompa/demo-03.webp" alt="Estadísticas y cierres de El Compa Admin (datos de ejemplo)" loading="lazy">
-            </div>
-          </div>
-          <div class="device-label"><b data-i18n="ec.devc.t">El Compa Admin</b><span data-i18n="ec.devc.s">iOS · el dueño</span></div>
-        </div>
-        <div class="device-col">
-          <div class="phone phone--android">
-            <div class="phone__screen">
-              <img src="assets/img/elcompa/android-demo-01.webp" alt="Captura de inventario con ventana abierta (datos de ejemplo)" loading="lazy">
-              <img src="assets/img/elcompa/android-demo-02.webp" alt="Envío de nómina del encargado (datos de ejemplo)" loading="lazy">
-              <img src="assets/img/elcompa/android-demo-03.webp" alt="Reportes al dueño (datos de ejemplo)" loading="lazy">
-              <img src="assets/img/elcompa/android-01.webp" alt="Login de Supervisores en Android" loading="lazy">
-            </div>
-          </div>
-          <div class="device-label"><b data-i18n="ec.devb.t">Supervisores</b><span data-i18n="ec.devb.s">Android · los encargados</span></div>
-        </div>
-      </div>
-      <p class="note" data-i18n="ec.note">El sistema opera en producción con los datos reales del negocio; estas capturas corren en modo demostración con información inventada.</p>
-      <p class="demo-note" data-i18n="ui.demo">Capturas con datos de ejemplo — no muestran información real de ningún negocio ni de sus clientes.</p>
-    </div>
-
-    <div class="apps2 rv">
-      <div class="app-card">
-        <h4><small data-i18n="ec.appc.k">App del dueño · iOS</small>El Compa Admin</h4>
-        <p data-i18n="ec.appc.d">Inventario con semáforo de 6 niveles, nómina semanal con congelado dominical, empleados y vacaciones, proveedores, cierres de caja con gráficas y reportes en tiempo real.</p>
-      </div>
-      <div class="app-card">
-        <h4><small data-i18n="ec.appb.k">App de encargados · Android</small>El Compa Supervisores</h4>
-        <p data-i18n="ec.appb.d">Captura diaria de inventario dentro de ventanas de tiempo, envío de pagos, reportes al dueño y notificaciones. Kotlin + Jetpack Compose.</p>
-      </div>
-    </div>
-
-    <ul class="feats rv">
-      <li><i>n.º 01</i><b data-i18n="ec.f1t">Semáforo de inventario</b><span data-i18n="ec.f1d">Seis niveles de stock con color, por producto y por sucursal.</span></li>
-      <li><i>n.º 02</i><b data-i18n="ec.f2t">Ventanas con reloj de servidor</b><span data-i18n="ec.f2d">La hora la dicta el servidor: cambiar la hora del teléfono no abre la ventana.</span></li>
-      <li><i>n.º 03</i><b data-i18n="ec.f3t">Nómina que se congela sola</b><span data-i18n="ec.f3d">Cada domingo la semana se cierra y queda auditada.</span></li>
-      <li><i>n.º 04</i><b data-i18n="ec.f4t">Credenciales desde el iPhone</b><span data-i18n="ec.f4d">El dueño crea y revoca los accesos de sus encargados.</span></li>
-      <li><i>n.º 05</i><b data-i18n="ec.f5t">Reportes en tiempo real</b><span data-i18n="ec.f5d">Lo que pasa en la sucursal llega al dueño con push.</span></li>
-      <li><i>n.º 06</i><b data-i18n="ec.f6t">Cierres de caja</b><span data-i18n="ec.f6d">Efectivo, tarjeta y apps, con gráficas semanales y mensuales.</span></li>
-      <li><i>n.º 07</i><b data-i18n="ec.f7t">Proveedores y pedidos</b><span data-i18n="ec.f7d">Historial de compras y totales en vivo.</span></li>
-      <li><i>n.º 08</i><b data-i18n="ec.f8t">Sin borrado duro</b><span data-i18n="ec.f8d">Los productos se archivan; la historia del negocio no se pierde.</span></li>
-    </ul>
-
-    <div class="arch rv" role="img" aria-label="Arquitectura del sistema El Compa">
-      <div class="arch__node"><b>Admin</b><span data-i18n="ec.arch.a">iOS (el dueño)</span></div>
-      <div class="arch__link"></div>
-      <div class="arch__node arch__node--core"><b>Firebase</b><span data-i18n="ec.arch.b">Nube segura · tiempo real</span></div>
-      <div class="arch__link"></div>
-      <div class="arch__node"><b>Supervisores</b><span data-i18n="ec.arch.c">Android (encargados)</span></div>
-    </div>
-
-    <div class="ch-stats rv">
-      <div><b>2</b><span data-i18n="ec.s1">sucursales en producción</span></div>
-      <div><b>6</b><span data-i18n="ec.s2">niveles del semáforo</span></div>
-      <div><b>2</b><span data-i18n="ec.s3">plataformas nativas</span></div>
-      <div><b>1</b><span data-i18n="ec.s4">fuente de la verdad: el servidor</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 04 · LA COCINA ============ -->
-<section class="chapter chapter--lacocina" id="lacocina" data-spy>
-  <div class="chapter__inner">
-    <span class="ch-num" aria-hidden="true">04</span>
-    <div class="ch-head rv">
-      <img class="ch-icon" src="assets/img/lacocina/icon.webp" alt="Ícono de La Cocina" width="84" height="84">
-      <div>
-        <p class="ch-kicker" data-i18n="lc.kicker">Caso 04 · Restaurante mexicano · York, Nebraska</p>
-        <h2 class="ch-title">La Cocina</h2>
-        <p class="ch-pitch" data-i18n="lc.pitch">Lealtad sin fricción: la app lee el ticket físico con la cámara, valida que sea real y convierte el consumo en puntos de un pase de batalla de 100 niveles.</p>
-        <ul class="ch-chips">
-          <li data-i18n="lc.chip1">iOS</li>
-          <li class="hot" data-i18n="lc.chip2">Concepto funcional</li>
-          <li data-i18n="lc.chip3">VisionKit OCR</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="ch-stage rv">
-      <div class="duo">
-        <div class="device-col">
-          <div class="phone">
-            <div class="phone__screen">
-              <img src="assets/img/lacocina/es/shot-01.webp" data-lang-src="assets/img/lacocina/{lang}/shot-01.webp" alt="Home de La Cocina" loading="lazy">
-              <img src="assets/img/lacocina/es/shot-02.webp" data-lang-src="assets/img/lacocina/{lang}/shot-02.webp" alt="Menú de La Cocina" loading="lazy">
-              <img src="assets/img/lacocina/es/shot-03.webp" data-lang-src="assets/img/lacocina/{lang}/shot-03.webp" alt="Pase de batalla de La Cocina" loading="lazy">
-              <img src="assets/img/lacocina/es/shot-04.webp" data-lang-src="assets/img/lacocina/{lang}/shot-04.webp" alt="Mapa y contacto de La Cocina" loading="lazy">
-            </div>
-          </div>
-          <div class="device-label"><b data-i18n="lc.devc.t">La Cocina</b><span data-i18n="lc.devc.s">app del cliente</span></div>
-        </div>
-        <div class="device-col">
-          <div class="apps2 apps2--tight">
-            <div class="app-card">
-              <h4><small data-i18n="lc.appc.k">App del cliente</small>La Cocina</h4>
-              <p data-i18n="lc.appc.d">Escáner de tickets con OCR, pase de batalla con termómetro animado, menú bilingüe de 23 categorías, cupones por nivel y favoritos.</p>
-            </div>
-            <div class="app-card">
-              <h4><small data-i18n="lc.appb.k">App del negocio</small>La Cocina Admin</h4>
-              <p data-i18n="lc.appb.d">En construcción: gestión de tickets y recompensas para el staff.</p>
-            </div>
-            <p class="note" data-i18n="lc.note">Concepto funcional: primero la app que usa el cliente; el panel del negocio es la siguiente fase.</p>
-          </div>
-        </div>
-      </div>
-      <p class="demo-note" data-i18n="ui.demo">Capturas con datos de ejemplo — no muestran información real de ningún negocio ni de sus clientes.</p>
-    </div>
-
-    <ul class="feats rv">
-      <li><i>n.º 01</i><b data-i18n="lc.f1t">Escáner de tickets</b><span data-i18n="lc.f1d">Cámara + OCR leen el ticket del POS real (Clover) en segundos.</span></li>
-      <li><i>n.º 02</i><b data-i18n="lc.f2t">Validación anti-trampa</b><span data-i18n="lc.f2d">Header del negocio, máximo 30 días y cada código de barras cuenta una sola vez.</span></li>
-      <li><i>n.º 03</i><b data-i18n="lc.f3t">Pase de batalla</b><span data-i18n="lc.f3d">100 niveles con termómetro de mercurio animado.</span></li>
-      <li><i>n.º 04</i><b data-i18n="lc.f4t">Puntos por consumo</b><span data-i18n="lc.f4d">20 por visita + medio punto por dólar gastado.</span></li>
-      <li><i>n.º 05</i><b data-i18n="lc.f5t">Menú bilingüe</b><span data-i18n="lc.f5d">23 categorías con etiquetas de picante y vegetariano, ES/EN según el teléfono.</span></li>
-      <li><i>n.º 06</i><b data-i18n="lc.f6t">Cupones por nivel</b><span data-i18n="lc.f6d">Recompensas que se destapan del nivel 5 al 100.</span></li>
-      <li><i>n.º 07</i><b data-i18n="lc.f7t">Cómo llegar</b><span data-i18n="lc.f7d">Mapa, Waze/Google/Apple Maps y llamada con un toque.</span></li>
-      <li><i>n.º 08</i><b data-i18n="lc.f8t">Privacidad primero</b><span data-i18n="lc.f8d">Todo vive en el teléfono del cliente; cero cuentas, cero fricción.</span></li>
-    </ul>
-
-    <div class="arch rv" role="img" aria-label="Arquitectura de La Cocina">
-      <div class="arch__node"><b>La Cocina</b><span data-i18n="lc.arch.a">App cliente (iPhone)</span></div>
-      <div class="arch__link"></div>
-      <div class="arch__node arch__node--core"><b>iOS</b><span data-i18n="lc.arch.b">Escáner y datos en el teléfono</span></div>
-      <div class="arch__link"></div>
-      <div class="arch__node"><b>Admin</b><span data-i18n="lc.arch.c">Panel del negocio (en construcción)</span></div>
-    </div>
-
-    <div class="ch-stats rv">
-      <div><b>100</b><span data-i18n="lc.s1">niveles del pase</span></div>
-      <div><b>23</b><span data-i18n="lc.s2">categorías de menú</span></div>
-      <div><b>16</b><span data-i18n="lc.s3">pantallas</span></div>
-      <div><b>2</b><span data-i18n="lc.s4">idiomas</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PROCESO ============ -->
-<section class="process" id="proceso" data-spy>
-  <div class="process__inner">
-    <h2 class="rv" data-i18n="pr.h2">Cómo <em>trabajo</em></h2>
+<!-- ============ CÓMO TRABAJO ============ -->
+<section class="section" id="proceso" aria-labelledby="pr-h">
+  <div class="wrap">
+    <p class="eyebrow rv" data-i18n="pr.eyebrow">Cómo trabajo</p>
+    <h2 class="h2 rv" id="pr-h" data-i18n="pr.h2">De tu negocio <span class="dim">a la tienda.</span></h2>
     <div class="steps">
-      <div class="step rv"><i>i.</i><div><b data-i18n="pr.s1t">Descubrimiento en tu negocio</b><p data-i18n="pr.s1d">Me siento con el dueño y su operación real: propinas, ventanas de captura, mesas que se juntan, tickets del POS. Las reglas de la app salen de ahí, no de un template.</p></div></div>
-      <div class="step rv"><i>ii.</i><div><b data-i18n="pr.s2t">Precio acorde a tu negocio</b><p data-i18n="pr.s2d">Cada proyecto se cotiza a la medida de tu negocio y de tus necesidades reales — sin paquetes inflados ni funciones que no vas a usar.</p></div></div>
-      <div class="step rv"><i>iii.</i><div><b data-i18n="pr.s3t">Calidad y utilidad de verdad</b><p data-i18n="pr.s3d">Comprometido con la calidad y con la verdadera utilidad: apps nativas, rápidas y seguras, que tu equipo y tus clientes usan a diario porque de verdad les sirven.</p></div></div>
-      <div class="step rv"><i>iv.</i><div><b data-i18n="pr.s4t">Más de lo que imaginabas</b><p data-i18n="pr.s4d">Soy proactivo: te propongo opciones y funciones que no habías imaginado — un rompecabezas que premia con vino, un semáforo de inventario, un pase de batalla — para que tu app dé más valor del que pediste.</p></div></div>
-      <div class="step rv"><i>v.</i><div><b data-i18n="pr.s5t">App Store y operación</b><p data-i18n="pr.s5d">Tu app publicada y operando: App Store, notificaciones, analítica y soporte. La entrega no es un archivo: es tu negocio funcionando con su app.</p></div></div>
+      <div class="step rv"><i>01</i><b data-i18n="pr.s1t">Descubrimiento en tu negocio</b><p data-i18n="pr.s1d">Me siento con el dueño y su operación real: propinas, ventanas de captura, mesas que se juntan, tickets del POS. Las reglas de la app salen de ahí, no de un template.</p></div>
+      <div class="step rv"><i>02</i><b data-i18n="pr.s2t">Precio acorde a tu negocio</b><p data-i18n="pr.s2d">Cada proyecto se cotiza a la medida de tu negocio y de tus necesidades reales, sin paquetes inflados ni funciones que no vas a usar.</p></div>
+      <div class="step rv"><i>03</i><b data-i18n="pr.s3t">Calidad y utilidad de verdad</b><p data-i18n="pr.s3d">Apps nativas y rápidas que tu equipo y tus clientes usan a diario porque de verdad les sirven.</p></div>
+      <div class="step rv"><i>04</i><b data-i18n="pr.s4t">Más de lo que imaginabas</b><p data-i18n="pr.s4d">Te propongo funciones que no habías imaginado —un rompecabezas que premia con vino, un semáforo de inventario, una nómina que se cierra sola— para que tu app dé más de lo que pediste.</p></div>
+      <div class="step rv"><i>05</i><b data-i18n="pr.s5t">Publicada y operando</b><p data-i18n="pr.s5d">Tu app en la tienda, con notificaciones y soporte. La entrega no es un archivo: es tu negocio funcionando con su app.</p></div>
     </div>
     <ul class="stack rv">
-      <li>SwiftUI</li><li>Swift 6</li><li>Kotlin + Compose</li><li>Firebase</li>
-      <li>VisionKit OCR</li><li>MapKit</li><li>SwiftData</li><li>App Store</li>
+      <li>SwiftUI</li><li>Swift 6</li><li>Kotlin + Jetpack Compose</li><li>Firebase</li><li>iCloud</li><li>App Store</li>
     </ul>
   </div>
 </section>
+</main>
 
 <!-- ============ CONTACTO ============ -->
-<section class="contact" id="contacto" data-spy>
-  <div class="contact__inner">
-    <h2 class="rv" data-i18n="ct.h2">¿Tu negocio necesita <em>su app</em>?</h2>
-    <p class="rv" data-i18n="ct.p">Cuéntame qué hace tu negocio y te propongo cómo se vería su sistema — sin compromiso y en tu idioma.</p>
-    <a class="btn btn--gold rv" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#106;&#117;&#97;&#110;&#109;&#97;&#110;&#117;&#101;&#108;&#99;&#104;&#105;&#111;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;?subject=Quiero%20una%20app%20para%20mi%20negocio" data-i18n="ct.cta">Escríbeme</a>
-    <p class="contact__where rv"><a class="contact__mail" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#106;&#117;&#97;&#110;&#109;&#97;&#110;&#117;&#101;&#108;&#99;&#104;&#105;&#111;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#106;&#117;&#97;&#110;&#109;&#97;&#110;&#117;&#101;&#108;&#99;&#104;&#105;&#111;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a></p>
+<section class="contact" id="contacto" aria-labelledby="ct-h">
+  <div class="wrap">
+    <p class="eyebrow rv" data-i18n="ct.eyebrow">Contacto</p>
+    <h2 class="rv" id="ct-h" data-i18n="ct.h2">¿Tu negocio necesita <span class="dim">su app?</span></h2>
+    <p class="rv" data-i18n="ct.p">Cuéntame qué hace tu negocio y te propongo cómo se vería su sistema, sin compromiso y en tu idioma.</p>
+    <a class="btn btn--light rv" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#106;&#117;&#97;&#110;&#109;&#97;&#110;&#117;&#101;&#108;&#99;&#104;&#105;&#111;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;?subject=Quiero%20una%20app%20para%20mi%20negocio" data-i18n="ct.cta">Escríbeme</a>
+    <p class="rv"><a class="contact__mail" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#106;&#117;&#97;&#110;&#109;&#97;&#110;&#117;&#101;&#108;&#99;&#104;&#105;&#111;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#106;&#117;&#97;&#110;&#109;&#97;&#110;&#117;&#101;&#108;&#99;&#104;&#105;&#111;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a></p>
   </div>
 </section>
 
-<footer>
-  <span data-i18n="ft.made">© 2026 Juan Cornejo — hecha a mano, como todo lo de arriba.</span>
-  <span>juancornejo.com</span>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span data-i18n="ft.made">© 2026 Juan Cornejo — hecha a mano, como todo lo de arriba.</span>
+    <nav aria-label="Pie de página">
+      <a href="#proyectos" data-i18n="nav.work">Proyectos</a>
+      <a href="/horalia/">Horalia</a>
+      <a href="/escuela-de-blackjack/" data-i18n="bj.name">Escuela de Blackjack</a>
+      <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+    </nav>
+  </div>
 </footer>
-
-<script src="resume.js"></script>
 </body>
 </html>
